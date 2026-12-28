@@ -1,8 +1,0 @@
-data/
-__pycache__/
-*.pyc
-.venv/
-.env
-node_modules/
-dist/
-.DS_Store

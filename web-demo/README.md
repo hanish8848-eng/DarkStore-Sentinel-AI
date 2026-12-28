@@ -1,2 +1,0 @@
-# DarkStore Sentinel AI — hosted demo
-Browser-only deployment of the React dashboard from https://github.com/hanish8848-eng/DarkStore-Sentinel-AI. Python-generated synthetic forecasts are embedded; the browser recalculates inventory/expiry/transfer scenarios and keeps simulated approvals in localStorage. No FastAPI server, external LLM, live retail data, CSV ingestion or shared SQLite DB in this hosted demo. The full Python project is available on GitHub.
